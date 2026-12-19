@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "meowmeow-fp-hp",
+  "compatibility_date": "2026-05-17",
+  // 公開は https://meowmeow-fp.com だけ。workers.dev のURLは使わない
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "."
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
