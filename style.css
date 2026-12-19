@@ -472,18 +472,10 @@ ul {
   width: 240px;
 }
 
-.profile__photo-placeholder {
-  width: 240px;
-  height: 280px;
-  background: var(--bg-gray);
-  border-radius: var(--radius);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--gray2);
-  font-family: 'Outfit', sans-serif;
-  font-size: 14px;
-  letter-spacing: 0.08em;
+.profile__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .profile__text {
@@ -866,11 +858,6 @@ details[open] .faq__toggle::after {
 
   .profile__photo {
     width: 180px;
-  }
-
-  .profile__photo-placeholder {
-    width: 180px;
-    height: 210px;
   }
 
   .profile__text {
