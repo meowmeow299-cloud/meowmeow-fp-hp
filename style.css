@@ -574,41 +574,6 @@ ul {
   line-height: 1.7;
 }
 
-/* --- Voice --- */
-.voice__grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-.voice__card {
-  background: var(--bg-gray);
-  border-radius: var(--radius);
-  padding: 32px 28px;
-  box-shadow: var(--shadow);
-}
-
-.voice__card-head {
-  margin-bottom: 16px;
-}
-
-.voice__card-label {
-  font-family: 'Outfit', sans-serif;
-  font-weight: 500;
-  font-size: 12px;
-  color: var(--green);
-  letter-spacing: 0.06em;
-  border: 1px solid var(--green);
-  padding: 3px 12px;
-  border-radius: 100px;
-}
-
-.voice__card-text {
-  font-size: 14px;
-  line-height: 1.9;
-  color: var(--text);
-}
-
 /* --- FAQ --- */
 .faq__list {
   max-width: 720px;
@@ -933,11 +898,6 @@ details[open] .faq__toggle::after {
 
   .flow__step {
     padding: 24px 20px;
-  }
-
-  /* Voice mobile */
-  .voice__grid {
-    grid-template-columns: 1fr;
   }
 
   /* Contact mobile */
