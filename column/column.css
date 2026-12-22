@@ -6,6 +6,8 @@
 .col h1{font-size:28px;line-height:1.5;margin:4px 0 20px}
 .col h2{font-size:21px;margin:48px 0 12px;padding-left:12px;border-left:4px solid var(--green);line-height:1.5}
 .col h3{font-size:16px;margin:0 0 8px}
+/* 題名は、言葉のまとまり（.ph）の切れ目でだけ折る */
+.col .ph{display:inline-block}
 .col .back{margin-top:56px;font-size:14px}
 
 /* 記事 */
@@ -69,4 +71,6 @@
 @media(max-width:560px){
 .col h1{font-size:24px}
 .col .cat{padding:16px 16px}
+.col .pc{padding:16px 16px}
+.col .pc b{font-size:17px}
 }
