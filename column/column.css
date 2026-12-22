@@ -62,6 +62,9 @@
 .col .pc{display:block;border-radius:var(--radius);padding:18px 22px;text-decoration:none;color:var(--text);background:var(--bg-gray);transition:box-shadow .2s}
 .col .pc:hover{box-shadow:var(--shadow)}
 .col .pc b{display:block;font-size:18px;line-height:1.5}
+/* 押せるとわかるように、下の一覧と同じ「›」を右はしに出す */
+.col .pc{position:relative;padding-right:44px}
+.col .pc::after{content:'›';position:absolute;right:18px;top:50%;transform:translateY(-50%);color:var(--green);font-size:22px}
 .col .pc-steps{display:block;font-size:13px;color:var(--gray1);margin-top:6px}
 .col .alist li{border-bottom:1px solid var(--bg-gray)}
 .col .alist li:last-child{border-bottom:0}
@@ -71,6 +74,7 @@
 @media(max-width:560px){
 .col h1{font-size:24px}
 .col .cat{padding:16px 16px}
-.col .pc{padding:16px 16px}
+.col .pc{padding:16px 40px 16px 16px}
+.col .pc::after{right:14px}
 .col .pc b{font-size:17px}
 }

@@ -433,6 +433,21 @@ ul {
   transition: box-shadow 0.2s, transform 0.2s;
 }
 
+.teaser__card {
+  position: relative;
+  padding-right: 48px;
+}
+
+.teaser__card::after {
+  content: '›';
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--green);
+  font-size: 22px;
+}
+
 .teaser__card:hover {
   box-shadow: var(--shadow);
   transform: translateY(-1px);
@@ -974,7 +989,11 @@ details[open] .faq__toggle::after {
   }
 
   .teaser__card {
-    padding: 16px 18px;
+    padding: 16px 40px 16px 18px;
+  }
+
+  .teaser__card::after {
+    right: 14px;
   }
 
   .teaser__card b {
