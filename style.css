@@ -243,6 +243,13 @@ ul {
   color: #fff;
 }
 
+.hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
 /* --- Section common --- */
 .section {
   padding: 96px 24px;
@@ -402,6 +409,69 @@ ul {
   font-size: 15px;
   color: var(--gray1);
   line-height: 1.9;
+}
+
+/* --- Column teaser（お悩みの下に置く、コラムへの入口） --- */
+.teaser {
+  max-width: 560px;
+  margin: 64px auto 0;
+  text-align: center;
+}
+
+.teaser__lead {
+  font-size: 14px;
+  color: var(--gray1);
+  margin-bottom: 12px;
+}
+
+.teaser__card {
+  display: block;
+  text-align: left;
+  border: 1.5px solid var(--green);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.teaser__card:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-1px);
+}
+
+.teaser__cat {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--green);
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.teaser__card b {
+  display: block;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.teaser__card .ph {
+  display: inline-block;
+}
+
+.teaser__steps {
+  display: block;
+  font-size: 13px;
+  color: var(--gray1);
+  margin-top: 6px;
+}
+
+.teaser__more {
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+.teaser__more a {
+  color: var(--green);
+  border-bottom: 1px solid var(--green);
 }
 
 /* --- Service --- */
@@ -889,6 +959,28 @@ details[open] .faq__toggle::after {
   }
 
   /* Contact mobile */
+  .hero__buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hero__buttons .btn {
+    width: 100%;
+    max-width: 280px;
+    padding-left: 24px;
+    padding-right: 24px;
+    text-align: center;
+  }
+
+  .teaser__card {
+    padding: 16px 18px;
+  }
+
+  .teaser__card b {
+    font-size: 17px;
+  }
+
   .contact__buttons {
     flex-direction: column;
     align-items: center;
