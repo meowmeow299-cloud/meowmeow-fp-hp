@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>コラム | meowmeow_FP</title>
+  <meta name="description" content="お金のことを、大きな流れから「今日やること」まで。家計管理の全体の流れと、固定費・保険・借金・もしものお金の記事をまとめています。">
+  <link rel="canonical" href="https://meowmeow-fp.com/column/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="meowmeow_FP">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://meowmeow-fp.com/column/">
+  <meta property="og:title" content="コラム | meowmeow_FP">
+  <meta property="og:description" content="お金のことを、大きな流れから「今日やること」まで。家計管理の全体の流れと、固定費・保険・借金・もしものお金の記事をまとめています。">
+  <meta property="og:image" content="https://meowmeow-fp.com/images/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@meowmeow_fp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/column/column.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="header__inner">
+      <a href="/" class="header__logo"><span class="header__logo-main">meowmeow_FP</span></a>
+      <button class="header__menu-btn" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#service">Service</a></li>
+          <li><a href="/#profile">Profile</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/column/">Column</a></li>
+          <li><a href="/#contact" class="header__nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="col col--wide">
+<p class="eyebrow">Column</p>
+<h1>コラム</h1>
+<p class="intro">お金のことを、大きな流れから「今日やること」まで。まずは「全体の記事」からどうぞ。</p>
+<section class="cat"><h2>家計管理</h2>
+<p class="sub">全体の記事</p>
+<a class="pc" href="/column/household/"><b>家計管理ってどうやる？はじめての人のための5つのステップ</b><span class="pc-steps">知る → 見直す → 返す → 貯める → 続ける</span></a>
+<p class="sub">テーマの記事</p>
+<ul class="alist">
+<li><a href="/column/fixed-costs/"><span>節約は、毎日がんばるもの？ 一度で済む固定費の見直し方</span></a></li>
+<li><a href="/column/insurance/"><span>その保険、本当に必要？ 残すものと、やめる順番</span></a></li>
+<li><a href="/column/debt/"><span>返しているのに減らない。借金は、どれから返す？</span></a></li>
+<li><a href="/column/emergency-fund/"><span>もしものお金は、いくらあれば安心？ 貯め方と置き場所</span></a></li>
+</ul></section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">meowmeow_FP</span>
+        <p class="footer__desc">お金と人生に、たしかな道しるべを</p>
+      </div>
+      <nav class="footer__nav">
+        <ul>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#service">Service</a></li>
+          <li><a href="/#profile">Profile</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/column/">Column</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copy"><span class="mono">&copy; 2026</span> meowmeow_FP</p>
+    </div>
+  </footer>
+  <a href="#top" class="back-to-top" aria-label="ページ上部へ戻る">↑</a>
+  <script>
+const menuBtn=document.querySelector('.header__menu-btn'),nav=document.querySelector('.header__nav');
+menuBtn.addEventListener('click',()=>{const o=menuBtn.getAttribute('aria-expanded')==='true';
+menuBtn.setAttribute('aria-expanded',!o);nav.classList.toggle('is-open');menuBtn.classList.toggle('is-open');});
+const header=document.querySelector('.header');
+window.addEventListener('scroll',()=>{header.classList.toggle('is-scrolled',window.scrollY>10);});
+</script>
+</body>
+</html>

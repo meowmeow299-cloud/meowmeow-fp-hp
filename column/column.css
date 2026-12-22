@@ -1,0 +1,72 @@
+/* コラムのページ用。HP本体の style.css のあとに読みこむ（色や角丸は style.css の変数を使う） */
+.col{max-width:760px;margin:0 auto;padding:calc(var(--header-h) + 40px) 20px 80px}
+.col--wide{max-width:960px}
+.col a{color:var(--green);text-decoration:underline}
+.col .eyebrow{font-family:'Outfit','Noto Sans JP',sans-serif;font-weight:500;font-size:13px;color:var(--green);letter-spacing:.08em}
+.col h1{font-size:28px;line-height:1.5;margin:4px 0 20px}
+.col h2{font-size:21px;margin:48px 0 12px;padding-left:12px;border-left:4px solid var(--green);line-height:1.5}
+.col h3{font-size:16px;margin:0 0 8px}
+.col .back{margin-top:56px;font-size:14px}
+
+/* 記事 */
+.art{font-size:16px;line-height:2;max-width:640px;margin:0 auto}
+.art p{margin:20px 0}
+.art h1{margin-bottom:32px}
+.art h2{margin-top:88px;margin-bottom:20px;font-size:22px}
+.art h3{margin-top:24px}
+.art .h3{font-size:17px;margin:28px 0 8px}
+.art .box{border-radius:var(--radius);margin:28px 0;padding:18px 22px;line-height:1.9;font-size:15px}
+.art .box .lb{font-size:12px;font-weight:700;letter-spacing:.04em;display:block;margin-bottom:2px;color:var(--green)}
+.art .box.point{background:#EEF1E8;border:1px solid #C9D1BB}
+.art .box.me{background:#fff;border:1.5px solid var(--green)}
+.art .todobox{background:var(--bg-gray);border-radius:var(--radius);padding:18px 22px 10px;margin:32px 0 0}
+.art .todobox h3{margin:0 0 4px;font-size:14px;color:var(--green)}
+.art .todo{margin:12px 0}
+.art .todobox .todo{margin:0}
+.art .todo li{padding:4px 0 4px 28px;position:relative}
+.art .todo li::before{content:"";position:absolute;left:2px;top:13px;width:14px;height:14px;border:1.5px solid var(--gray1);border-radius:3px}
+.art .ul,.art .ol{margin:12px 0 12px 1.5em}
+.art .ul{list-style:disc}
+.art .ul li,.art .ol li{margin:6px 0}
+.art table{border-collapse:collapse;margin:14px 0;font-size:15px;width:100%}
+.art th,.art td{border:1px solid var(--gray3);padding:8px 12px;text-align:left}
+.art th{background:var(--bg-gray)}
+.art th:first-child,.art td:first-child{min-width:8.5em}
+/* 3列以上の表（class="stack"）は、スマホの幅では1行ずつのカードに組みかえる */
+@media(max-width:560px){
+.art th:first-child,.art td:first-child{min-width:6em}
+.art table.stack,.art table.stack tbody{display:block}
+.art table.stack tr{display:block;border:1px solid var(--gray3);margin-bottom:10px;padding:10px 14px}
+.art table.stack tr:first-child{display:none}
+.art table.stack td{display:block;border:0;padding:0;min-width:0}
+.art table.stack td:first-child{font-weight:700;margin-bottom:4px}
+.art table.stack td:not(:first-child){margin-top:6px;line-height:1.8}
+.art table.stack td:not(:first-child)::before{content:attr(data-label);display:block;font-size:12px;color:var(--gray1);font-weight:400}
+}
+.art hr{border:0;border-top:1px solid var(--gray3);margin:48px 0 16px}
+.art .note{font-size:12.5px;color:var(--gray1);margin:6px 0;line-height:1.7;word-break:break-all}
+.art .flow{border-top:1px solid var(--gray3);border-bottom:1px solid var(--gray3);padding:14px 4px;margin:28px 0 0;font-size:14.5px;line-height:1.7}
+.art .flow .lb{font-size:12px;font-weight:700;color:var(--green);letter-spacing:.04em;display:block;margin-bottom:4px}
+.art .flow ol{margin:0 0 0 1.4em}
+.art .flow li{margin:3px 0}
+.art .flow a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--gray3)}
+.art .flow a:hover{color:var(--green)}
+
+/* 一覧 */
+.col .intro{margin-bottom:8px}
+.col .cat{border:1px solid var(--gray3);border-radius:var(--radius);padding:20px 24px;margin:28px 0}
+.col .cat h2{margin:0 0 16px}
+.col .sub{font-size:13px;color:var(--gray1);margin:20px 0 2px}
+.col .pc{display:block;border-radius:var(--radius);padding:18px 22px;text-decoration:none;color:var(--text);background:var(--bg-gray);transition:box-shadow .2s}
+.col .pc:hover{box-shadow:var(--shadow)}
+.col .pc b{display:block;font-size:18px;line-height:1.5}
+.col .pc-steps{display:block;font-size:13px;color:var(--gray1);margin-top:6px}
+.col .alist li{border-bottom:1px solid var(--bg-gray)}
+.col .alist li:last-child{border-bottom:0}
+.col .alist a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 4px;color:var(--text);text-decoration:none;font-size:15px}
+.col .alist a::after{content:'›';color:var(--green);font-size:18px}
+.col .alist a:hover{color:var(--green)}
+@media(max-width:560px){
+.col h1{font-size:24px}
+.col .cat{padding:16px 16px}
+}
