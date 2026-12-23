@@ -51,6 +51,10 @@
 .art .flow .lb{font-size:12px;font-weight:700;color:var(--green);letter-spacing:.04em;display:block;margin-bottom:4px}
 .art .flow ol{margin:0 0 0 1.4em}
 .art .flow li{margin:3px 0}
+.art .flow ul{list-style:none;margin:2px 0 4px .2em;font-size:13.5px}
+.art .flow ul li{margin:1px 0}
+.art .flow ul li::before{content:'– ';color:var(--gray1)}
+.art .flow ul a{color:var(--gray1)}
 .art .flow a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--gray3)}
 .art .flow a:hover{color:var(--green)}
 
